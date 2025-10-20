@@ -32,3 +32,5 @@ object boundingBox:
 
       Location(minX, minY, Rectangle(maxX - minX, maxY - minY))
   end apply
+
+end boundingBox
